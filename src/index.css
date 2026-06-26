@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* Backgrounds */
+  --color-bg-base:        #F2F2F0;   /* warm page bg */
+  --color-bg-card:        #FFFFFF;   /* white cards */
+  --color-bg-elevated:    #F7F7F5;   /* section group / hero bg */
+
+  /* Borders */
+  --color-border-subtle:  #E8E8E4;   /* hairline dividers */
+  --color-border-focus:   #141414;   /* focus ring — monochrome */
+
+  /* Text */
+  --color-text-primary:   #141414;   /* near-black — headings, labels */
+  --color-text-secondary: #6B6B6B;   /* email, sub-labels */
+  --color-text-muted:     #9B9B9B;   /* section titles: "Account", "Support" */
+
+  /* Accents */
+  --color-accent-primary: #141414;   /* arrows, active tab — stays monochrome */
+  --color-accent-warm:    #8B7355;   /* current value hints: "English", "Light" */
+
+  /* Status / Priority */
+  --color-priority-high:   #D92D20;
+  --color-priority-medium: #B54708;
+  --color-priority-low:    #027A48;
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* Shadows */
+  --shadow-card:       0 1px 3px rgba(0,0,0,0.06);
+  --shadow-card-hover: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-focus-ring: 0 0 0 3px rgba(20,20,20,0.15);
+}
